@@ -1,0 +1,72 @@
+*,
+*:before, 
+*:after{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body{
+  font-family: Lato, sans-serif;
+  background-color: #1b1b32;
+  min-height: 100vh;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+}
+#drum-machine{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  background-color: #dfdfe2;
+  max-width: 90vw;
+  width: 300px;
+  height: 400px;
+  margin: 10px 5px;
+  padding: 15px 10px;
+  border: 2px solid #ffffff; 
+  border-radius: 5px;
+  box-shadow: 0 5px 14px rgba(0,0,0,0.1)
+   }
+#display {
+  width: 90%;
+  height: 50px;
+  text-align: center;
+  background-color: #423206;
+  padding: 10px;
+  margin-bottom: 10px;      
+  font-size: 24px;
+  color: limegreen;
+  border: 2px solid #0d575c;
+  border-radius: 5px;
+  line-height: 30px;        
+}
+#pad-bank {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 10px;                            
+  width: 100%;
+}
+.drum-pad {
+  background-color: #f1be32;
+  border-radius: 5px;
+  border: 2px solid #b28800;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+  user-select: none; 
+  ?
+}
+.drum-pad:hover {
+  background-color: #d9a900;
+}
+.drum-pad:active {
+  background-color: purple;
+  color: white;
+}
